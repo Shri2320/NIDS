@@ -1,4 +1,4 @@
-# NetSec Analysis (Phase 2 - no Docker, no ML)
+# NetSec Analysis
 
 Services: FastAPI backend + worker, Scapy sniffer/simulator, React dashboard.
 Needs local PostgreSQL 16, Redis (6.2+), Python 3.12 (uv downloads it automatically), uv, Node 18+.
