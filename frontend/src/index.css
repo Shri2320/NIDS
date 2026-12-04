@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-slate-200;
+  }
+}
+
+.cyber-grid {
+  background-image: radial-gradient(circle, #20293a 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+.glow-cyan {
+  box-shadow: 0 0 15px rgba(78, 129, 238, 0.2);
+}
+
+.glow-red {
+  box-shadow: 0 0 15px rgba(225, 79, 98, 0.2);
+}
